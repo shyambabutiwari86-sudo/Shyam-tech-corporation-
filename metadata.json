@@ -1,0 +1,6 @@
+{
+  "name": "Shyam Business AI",
+  "description": "Multi-tenant business management SaaS platform for small Indian businesses combining Billing, CRM, Inventory, Reports and an AI Business Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
